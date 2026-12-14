@@ -77,7 +77,7 @@ window.WEBRING_SITES = [
     {
         "url": "https://technicalwriting.dev",
         "name": "technicalwriting.dev",
-        "description": "Field notes from the frontier of technical writing"
+        "description": "Kayce Basques's blog"
     },
     {
         "url": "https://bufferbuffer.com",
